@@ -1,0 +1,151 @@
+@use "variables" as *; //as * 안 붙이면 무조건 variables.를 써야 함, max-width: variables.$container-max;
+@use "reset";
+@use "layout";
+
+
+
+/* ========== sub ========== */
+.sub {
+  min-height: 600px;
+  padding: 60px 0;
+  align-items: flex-start;
+}
+
+.sub-detail {
+  width: 100%;
+  display: flex;
+  gap: 60px;
+  align-items: flex-start;
+}
+
+.sub-img {
+  flex: 1;
+
+  img {
+    width: 100%;
+    border-radius: $radius-8;
+    display: block;
+  }
+}
+
+.sub-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-top: 10px;
+
+  h2 {
+    font-size: 28px;
+    font-weight: bold;
+    color: #131313;
+  }
+
+  #subDesc {
+    font-size: 15px;
+    color: $color-gray-666;
+    line-height: 1.6;
+    text-align: left;
+  }
+}
+
+.sub-price {
+  font-size: 26px;
+  font-weight: bold;
+  color: #131313;
+  text-align: left;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #eee;
+}
+
+.sub-qty {
+  display: flex;
+  align-items: center;
+  border: 1px solid $color-gray-ddd;
+  border-radius: 6px;
+  width: fit-content;
+  overflow: hidden;
+}
+
+.qty-btn {
+  width: 44px;
+  height: 44px;
+  border: none;
+  background: #f5f5f5;
+  font-size: 20px;
+  cursor: pointer;
+  transition: background 0.15s;
+
+  &:hover {
+    background: #e0e0e0;
+  }
+}
+
+#qtyNum {
+  width: 64px;
+  text-align: center;
+  font-size: 17px;
+  font-weight: bold;
+  border-left: 1px solid $color-gray-ddd;
+  border-right: 1px solid $color-gray-ddd;
+  padding: 10px 0;
+  display: inline-block;
+  user-select: none;
+}
+
+.sub-total {
+  font-size: 15px;
+  color: #555;
+  padding-top: 14px;
+  border-top: 1px solid #eee;
+  text-align: left;
+
+  strong {
+    font-size: 22px;
+    font-weight: bold;
+    color: $md-active-bg;
+    margin-left: 6px;
+  }
+}
+
+.sub-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+.sub-btn {
+  flex: 1;
+  height: 62px;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  border-radius: $radius-8;
+  cursor: pointer;
+  letter-spacing: 1px;
+  padding-bottom: 1px; // 아래 여백을 1px 추가하여 글자를 위로 살짝 올림
+  transition: background 0.2s, transform 0.1s;
+
+  &:active {
+    transform: scale(0.98);
+  }
+}
+
+.cart-btn {
+  background: $color-white;
+  color: $md-active-bg;
+  background-color: $md-default-bg;
+
+  &:hover {
+    background: #f0f7f0;
+  }
+}
+
+.buy-btn {
+  background: $md-active-bg;
+  color: $color-white;
+
+  &:hover {
+    background: #0a4a0e;
+  }
+}
